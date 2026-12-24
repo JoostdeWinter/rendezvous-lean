@@ -25,7 +25,12 @@ The result for robots that face the same way (4.23) is proved here with a separa
 
 **Their data is not in this repository.** `get_data.py` reads it from their own release v2.0.0 and writes the 36 Lean files that need it. `changes.npz` holds only the changes to the main table.
 
-The Lean code was written with AI tools, mainly Claude.
+## AI credit
+
+The proof was made by AI models. Joost de Winter chose the problem and directed the work.
+
+* **Claude Opus 5.6** (Anthropic) wrote most of the Lean code, calculated the table for robots that face the same way, made the changes to the main table, and wrote the scripts and this README.
+* **GPT-6.3 Astra** (OpenAI) wrote the shorter version of the first part (`RdvBase.lean`), based on an earlier version by Claude.
 
 ## Check the proof
 
