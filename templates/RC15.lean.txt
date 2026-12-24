@@ -1,0 +1,28 @@
+import RA
+import W24
+
+set_option maxRecDepth 100000
+namespace OMA.RendezvousGrid
+def Y85 : CT := eval% (mkC 639 (rdT "<<class85>>") 0 20 0 639)
+def sU85 : String := "<<plus85>>"
+def U85 : CT := eval% (mkS 639 1 sU85)
+def cU85 : ℕ := eval% ((List.range 639).foldl (fun a k => a + cue 639 (U85.col k)) 0)
+def sV85 : String := "<<minus85>>"
+def V85 : CT := eval% (mkS 639 5000011 sV85)
+def cV85 : ℕ := eval% ((List.range 639).foldl (fun a k => a + cue 639 (V85.col k)) 0)
+def Z85 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words85>>") (mkL 639 sU85) (mkL 639 sV85))
+def yF85 : List (ℕ × ℕ) := eval% (letList 21 ((Z85.map Prod.fst).map (· ++ [false])))
+def yT85 : List (ℕ × ℕ) := eval% (letList 21 ((Z85.map Prod.fst).map (· ++ [true])))
+def cs85 : List ℕ := [<<count85>>]
+theorem o85 : D0.o 85 = 1572 := by decide +kernel
+theorem m85 : D0.m 85 = 98 := by decide +kernel
+theorem w85 : D0.ws 85 = Z85.map Prod.fst := ws_ok pw_eq o85 m85 (by decide +kernel) (by decide +kernel)
+theorem b85 : D0.cs 85 = cs85 := cs_ok o85 m85 (by decide +kernel) (by decide +kernel)
+theorem n85 : (Z85.map Prod.fst).length = 639 := by decide +kernel
+theorem f85 : letList 21 ((Z85.map Prod.fst).map (· ++ [false])) = yF85 := by decide +kernel
+theorem t85 : letList 21 ((Z85.map Prod.fst).map (· ++ [true])) = yT85 := by decide +kernel
+theorem y85 : Y85.ok = true := by decide +kernel
+theorem u85 : Cols 639 U85 cU85 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v85 : Cols 639 V85 cV85 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l85 : lenW 20 (Z85.map Prod.fst) = true := by decide +kernel
+end OMA.RendezvousGrid

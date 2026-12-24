@@ -1,0 +1,28 @@
+import RA
+import W24
+
+set_option maxRecDepth 100000
+namespace OMA.RendezvousGrid
+def Y47 : CT := eval% (mkC 584 (rdT "<<class47>>") 0 20 0 584)
+def sU47 : String := "<<plus47>>"
+def U47 : CT := eval% (mkS 584 1 sU47)
+def cU47 : ℕ := eval% ((List.range 584).foldl (fun a k => a + cue 584 (U47.col k)) 0)
+def sV47 : String := "<<minus47>>"
+def V47 : CT := eval% (mkS 584 5000011 sV47)
+def cV47 : ℕ := eval% ((List.range 584).foldl (fun a k => a + cue 584 (V47.col k)) 0)
+def Z47 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words47>>") (mkL 584 sU47) (mkL 584 sV47))
+def yF47 : List (ℕ × ℕ) := eval% (letList 21 ((Z47.map Prod.fst).map (· ++ [false])))
+def yT47 : List (ℕ × ℕ) := eval% (letList 21 ((Z47.map Prod.fst).map (· ++ [true])))
+def cs47 : List ℕ := [<<count47>>]
+theorem o47 : D0.o 47 = 599 := by decide +kernel
+theorem m47 : D0.m 47 = 97 := by decide +kernel
+theorem w47 : D0.ws 47 = Z47.map Prod.fst := ws_ok pw_eq o47 m47 (by decide +kernel) (by decide +kernel)
+theorem b47 : D0.cs 47 = cs47 := cs_ok o47 m47 (by decide +kernel) (by decide +kernel)
+theorem n47 : (Z47.map Prod.fst).length = 584 := by decide +kernel
+theorem f47 : letList 21 ((Z47.map Prod.fst).map (· ++ [false])) = yF47 := by decide +kernel
+theorem t47 : letList 21 ((Z47.map Prod.fst).map (· ++ [true])) = yT47 := by decide +kernel
+theorem y47 : Y47.ok = true := by decide +kernel
+theorem u47 : Cols 584 U47 cU47 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v47 : Cols 584 V47 cV47 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l47 : lenW 20 (Z47.map Prod.fst) = true := by decide +kernel
+end OMA.RendezvousGrid

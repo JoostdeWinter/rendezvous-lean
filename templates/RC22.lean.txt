@@ -1,0 +1,28 @@
+import RA
+import W24
+
+set_option maxRecDepth 100000
+namespace OMA.RendezvousGrid
+def Y113 : CT := eval% (mkC 364 (rdT "<<class113>>") 0 20 0 364)
+def sU113 : String := "<<plus113>>"
+def U113 : CT := eval% (mkS 364 1 sU113)
+def cU113 : ℕ := eval% ((List.range 364).foldl (fun a k => a + cue 364 (U113.col k)) 0)
+def sV113 : String := "<<minus113>>"
+def V113 : CT := eval% (mkS 364 5000011 sV113)
+def cV113 : ℕ := eval% ((List.range 364).foldl (fun a k => a + cue 364 (V113.col k)) 0)
+def Z113 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words113>>") (mkL 364 sU113) (mkL 364 sV113))
+def yF113 : List (ℕ × ℕ) := eval% (letList 21 ((Z113.map Prod.fst).map (· ++ [false])))
+def yT113 : List (ℕ × ℕ) := eval% (letList 21 ((Z113.map Prod.fst).map (· ++ [true])))
+def cs113 : List ℕ := [<<count113>>]
+theorem o113 : D0.o 113 = 2306 := by decide +kernel
+theorem m113 : D0.m 113 = 63 := by decide +kernel
+theorem w113 : D0.ws 113 = Z113.map Prod.fst := ws_ok pw_eq o113 m113 (by decide +kernel) (by decide +kernel)
+theorem b113 : D0.cs 113 = cs113 := cs_ok o113 m113 (by decide +kernel) (by decide +kernel)
+theorem n113 : (Z113.map Prod.fst).length = 364 := by decide +kernel
+theorem f113 : letList 21 ((Z113.map Prod.fst).map (· ++ [false])) = yF113 := by decide +kernel
+theorem t113 : letList 21 ((Z113.map Prod.fst).map (· ++ [true])) = yT113 := by decide +kernel
+theorem y113 : Y113.ok = true := by decide +kernel
+theorem u113 : Cols 364 U113 cU113 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v113 : Cols 364 V113 cV113 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l113 : lenW 20 (Z113.map Prod.fst) = true := by decide +kernel
+end OMA.RendezvousGrid

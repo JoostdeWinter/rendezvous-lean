@@ -1,0 +1,28 @@
+import RA
+import W24
+
+set_option maxRecDepth 100000
+namespace OMA.RendezvousGrid
+def Y55 : CT := eval% (mkC 620 (rdT "<<class55>>") 0 20 0 620)
+def sU55 : String := "<<plus55>>"
+def U55 : CT := eval% (mkS 620 1 sU55)
+def cU55 : ℕ := eval% ((List.range 620).foldl (fun a k => a + cue 620 (U55.col k)) 0)
+def sV55 : String := "<<minus55>>"
+def V55 : CT := eval% (mkS 620 5000011 sV55)
+def cV55 : ℕ := eval% ((List.range 620).foldl (fun a k => a + cue 620 (V55.col k)) 0)
+def Z55 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words55>>") (mkL 620 sU55) (mkL 620 sV55))
+def yF55 : List (ℕ × ℕ) := eval% (letList 21 ((Z55.map Prod.fst).map (· ++ [false])))
+def yT55 : List (ℕ × ℕ) := eval% (letList 21 ((Z55.map Prod.fst).map (· ++ [true])))
+def cs55 : List ℕ := [<<count55>>]
+theorem o55 : D0.o 55 = 844 := by decide +kernel
+theorem m55 : D0.m 55 = 109 := by decide +kernel
+theorem w55 : D0.ws 55 = Z55.map Prod.fst := ws_ok pw_eq o55 m55 (by decide +kernel) (by decide +kernel)
+theorem b55 : D0.cs 55 = cs55 := cs_ok o55 m55 (by decide +kernel) (by decide +kernel)
+theorem n55 : (Z55.map Prod.fst).length = 620 := by decide +kernel
+theorem f55 : letList 21 ((Z55.map Prod.fst).map (· ++ [false])) = yF55 := by decide +kernel
+theorem t55 : letList 21 ((Z55.map Prod.fst).map (· ++ [true])) = yT55 := by decide +kernel
+theorem y55 : Y55.ok = true := by decide +kernel
+theorem u55 : Cols 620 U55 cU55 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v55 : Cols 620 V55 cV55 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l55 : lenW 20 (Z55.map Prod.fst) = true := by decide +kernel
+end OMA.RendezvousGrid

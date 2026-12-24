@@ -1,0 +1,28 @@
+import RA
+import W24
+
+set_option maxRecDepth 100000
+namespace OMA.RendezvousGrid
+def Y123 : CT := eval% (mkC 624 (rdT "<<class123>>") 0 20 0 624)
+def sU123 : String := "<<plus123>>"
+def U123 : CT := eval% (mkS 624 1 sU123)
+def cU123 : ℕ := eval% ((List.range 624).foldl (fun a k => a + cue 624 (U123.col k)) 0)
+def sV123 : String := "<<minus123>>"
+def V123 : CT := eval% (mkS 624 5000011 sV123)
+def cV123 : ℕ := eval% ((List.range 624).foldl (fun a k => a + cue 624 (V123.col k)) 0)
+def Z123 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words123>>") (mkL 624 sU123) (mkL 624 sV123))
+def yF123 : List (ℕ × ℕ) := eval% (letList 21 ((Z123.map Prod.fst).map (· ++ [false])))
+def yT123 : List (ℕ × ℕ) := eval% (letList 21 ((Z123.map Prod.fst).map (· ++ [true])))
+def cs123 : List ℕ := [<<count123>>]
+theorem o123 : D0.o 123 = 2509 := by decide +kernel
+theorem m123 : D0.m 123 = 96 := by decide +kernel
+theorem w123 : D0.ws 123 = Z123.map Prod.fst := ws_ok pw_eq o123 m123 (by decide +kernel) (by decide +kernel)
+theorem b123 : D0.cs 123 = cs123 := cs_ok o123 m123 (by decide +kernel) (by decide +kernel)
+theorem n123 : (Z123.map Prod.fst).length = 624 := by decide +kernel
+theorem f123 : letList 21 ((Z123.map Prod.fst).map (· ++ [false])) = yF123 := by decide +kernel
+theorem t123 : letList 21 ((Z123.map Prod.fst).map (· ++ [true])) = yT123 := by decide +kernel
+theorem y123 : Y123.ok = true := by decide +kernel
+theorem u123 : Cols 624 U123 cU123 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v123 : Cols 624 V123 cV123 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l123 : lenW 20 (Z123.map Prod.fst) = true := by decide +kernel
+end OMA.RendezvousGrid

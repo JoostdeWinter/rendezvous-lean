@@ -1,0 +1,29 @@
+import RQ23
+import RS
+
+set_option maxRecDepth 100000
+namespace OMA.RendezvousGrid
+theorem x114_76 : rowsX' 2 14293652209664 2447 259 2369 78 PF PS (shl 2447 yP) ((pwL.drop 2445).take 2) 76 = true := by decide +kernel
+theorem r114_0 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 0).take 5) 0 = true := by decide +kernel
+theorem r114_5 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 5).take 5) 5 = true := by decide +kernel
+theorem r114_10 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 10).take 14) 10 = true := by decide +kernel
+theorem r114_24 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 24).take 15) 24 = true := by decide +kernel
+theorem r114_39 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 39).take 6) 39 = true := by decide +kernel
+theorem r114_45 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 45).take 9) 45 = true := by decide +kernel
+theorem r114_54 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 54).take 13) 54 = true := by decide +kernel
+theorem r114_67 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 67).take 13) 67 = true := by decide +kernel
+theorem r114_80 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 80).take 17) 80 = true := by decide +kernel
+theorem r114_97 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 97).take 16) 97 = true := by decide +kernel
+theorem r114_113 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 113).take 13) 113 = true := by decide +kernel
+theorem r114_126 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 126).take 15) 126 = true := by decide +kernel
+theorem r114_141 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 141).take 14) 141 = true := by decide +kernel
+theorem r114_155 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 155).take 14) 155 = true := by decide +kernel
+theorem r114_169 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 169).take 12) 169 = true := by decide +kernel
+theorem r114_181 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 181).take 7) 181 = true := by decide +kernel
+theorem r114_188 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 188).take 11) 188 = true := by decide +kernel
+theorem r114_199 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 199).take 14) 199 = true := by decide +kernel
+theorem r114_213 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 213).take 14) 213 = true := by decide +kernel
+theorem r114_227 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 227).take 13) 227 = true := by decide +kernel
+theorem r114_240 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 240).take 13) 240 = true := by decide +kernel
+theorem r114_253 : rowsC' 2 14293652209664 9301868370985 454 2369 78 cs114 PF PS Y114 S114 U114 V114 cU114 cV114 yF114 yT114 ((Z114.drop 253).take 13) 253 = true := by decide +kernel
+end OMA.RendezvousGrid

@@ -1,0 +1,50 @@
+import RA
+import W24
+
+set_option maxRecDepth 100000
+namespace OMA.RendezvousGrid
+def Y26 : CT := eval% (mkC 74 (rdT "<<class26>>") 0 20 0 74)
+def sU26 : String := "<<plus26>>"
+def U26 : CT := eval% (mkS 74 1 sU26)
+def cU26 : ℕ := eval% ((List.range 74).foldl (fun a k => a + cue 74 (U26.col k)) 0)
+def sV26 : String := "<<minus26>>"
+def V26 : CT := eval% (mkS 74 5000011 sV26)
+def cV26 : ℕ := eval% ((List.range 74).foldl (fun a k => a + cue 74 (V26.col k)) 0)
+def Z26 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words26>>") (mkL 74 sU26) (mkL 74 sV26))
+def yF26 : List (ℕ × ℕ) := eval% (letList 21 ((Z26.map Prod.fst).map (· ++ [false])))
+def yT26 : List (ℕ × ℕ) := eval% (letList 21 ((Z26.map Prod.fst).map (· ++ [true])))
+def cs26 : List ℕ := [<<count26>>]
+theorem o26 : D0.o 26 = 168 := by decide +kernel
+theorem m26 : D0.m 26 = 24 := by decide +kernel
+theorem w26 : D0.ws 26 = Z26.map Prod.fst := ws_ok pw_eq o26 m26 (by decide +kernel) (by decide +kernel)
+theorem b26 : D0.cs 26 = cs26 := cs_ok o26 m26 (by decide +kernel) (by decide +kernel)
+theorem n26 : (Z26.map Prod.fst).length = 74 := by decide +kernel
+theorem f26 : letList 21 ((Z26.map Prod.fst).map (· ++ [false])) = yF26 := by decide +kernel
+theorem t26 : letList 21 ((Z26.map Prod.fst).map (· ++ [true])) = yT26 := by decide +kernel
+theorem y26 : Y26.ok = true := by decide +kernel
+theorem u26 : Cols 74 U26 cU26 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v26 : Cols 74 V26 cV26 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l26 : lenW 20 (Z26.map Prod.fst) = true := by decide +kernel
+def Y27 : CT := eval% (mkC 506 (rdT "<<class27>>") 0 20 0 506)
+def sU27 : String := "<<plus27>>"
+def U27 : CT := eval% (mkS 506 1 sU27)
+def cU27 : ℕ := eval% ((List.range 506).foldl (fun a k => a + cue 506 (U27.col k)) 0)
+def sV27 : String := "<<minus27>>"
+def V27 : CT := eval% (mkS 506 5000011 sV27)
+def cV27 : ℕ := eval% ((List.range 506).foldl (fun a k => a + cue 506 (V27.col k)) 0)
+def Z27 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words27>>") (mkL 506 sU27) (mkL 506 sV27))
+def yF27 : List (ℕ × ℕ) := eval% (letList 21 ((Z27.map Prod.fst).map (· ++ [false])))
+def yT27 : List (ℕ × ℕ) := eval% (letList 21 ((Z27.map Prod.fst).map (· ++ [true])))
+def cs27 : List ℕ := [<<count27>>]
+theorem o27 : D0.o 27 = 192 := by decide +kernel
+theorem m27 : D0.m 27 = 85 := by decide +kernel
+theorem w27 : D0.ws 27 = Z27.map Prod.fst := ws_ok pw_eq o27 m27 (by decide +kernel) (by decide +kernel)
+theorem b27 : D0.cs 27 = cs27 := cs_ok o27 m27 (by decide +kernel) (by decide +kernel)
+theorem n27 : (Z27.map Prod.fst).length = 506 := by decide +kernel
+theorem f27 : letList 21 ((Z27.map Prod.fst).map (· ++ [false])) = yF27 := by decide +kernel
+theorem t27 : letList 21 ((Z27.map Prod.fst).map (· ++ [true])) = yT27 := by decide +kernel
+theorem y27 : Y27.ok = true := by decide +kernel
+theorem u27 : Cols 506 U27 cU27 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v27 : Cols 506 V27 cV27 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l27 : lenW 20 (Z27.map Prod.fst) = true := by decide +kernel
+end OMA.RendezvousGrid

@@ -1,0 +1,7 @@
+import W20
+
+set_option maxRecDepth 100000
+namespace OMA.RendezvousGrid
+/-- Columns 1749 to 2705 of the main factor. -/
+def PF7 : CT := eval% (mkC 2706 (rdT "<<table7>>") 3204168 20 1749 2706)
+end OMA.RendezvousGrid

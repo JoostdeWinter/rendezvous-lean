@@ -1,0 +1,29 @@
+import RQ26
+import RS
+
+set_option maxRecDepth 100000
+namespace OMA.RendezvousGrid
+theorem x138_48 : rowsX' 2 14293652209664 2700 6 2648 52 PF PS (shl 2700 yP) ((pwL.drop 2696).take 4) 48 = true := by decide +kernel
+theorem r138_0 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 0).take 5) 0 = true := by decide +kernel
+theorem r138_5 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 5).take 13) 5 = true := by decide +kernel
+theorem r138_18 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 18).take 12) 18 = true := by decide +kernel
+theorem r138_30 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 30).take 16) 30 = true := by decide +kernel
+theorem r138_46 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 46).take 13) 46 = true := by decide +kernel
+theorem r138_59 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 59).take 13) 59 = true := by decide +kernel
+theorem r138_72 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 72).take 15) 72 = true := by decide +kernel
+theorem r138_87 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 87).take 16) 87 = true := by decide +kernel
+theorem r138_103 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 103).take 14) 103 = true := by decide +kernel
+theorem r138_117 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 117).take 15) 117 = true := by decide +kernel
+theorem r138_132 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 132).take 15) 132 = true := by decide +kernel
+theorem r138_147 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 147).take 12) 147 = true := by decide +kernel
+theorem r138_159 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 159).take 14) 159 = true := by decide +kernel
+theorem r138_173 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 173).take 14) 173 = true := by decide +kernel
+theorem r138_187 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 187).take 14) 187 = true := by decide +kernel
+theorem r138_201 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 201).take 12) 201 = true := by decide +kernel
+theorem r138_213 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 213).take 10) 213 = true := by decide +kernel
+theorem r138_223 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 223).take 12) 223 = true := by decide +kernel
+theorem r138_235 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 235).take 9) 235 = true := by decide +kernel
+theorem r138_244 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 244).take 13) 244 = true := by decide +kernel
+theorem r138_257 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 257).take 9) 257 = true := by decide +kernel
+theorem r138_266 : rowsC' 2 14293652209664 9301868370985 329 2648 52 cs138 PF PS Y138 S138 U138 V138 cU138 cV138 yF138 yT138 ((Z138.drop 266).take 5) 266 = true := by decide +kernel
+end OMA.RendezvousGrid

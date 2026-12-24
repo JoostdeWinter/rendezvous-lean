@@ -1,0 +1,24 @@
+import W20
+
+set_option maxRecDepth 100000
+namespace OMA.RendezvousGrid
+open Tr
+/-- The words of the main groups, largest first. -/
+def pwL : List (List Bool) := eval% (rdW "<<main>>")
+/-- Their tree. -/
+def tpD : Tr := eval% (mkT 17 pwL)
+/-- The tree inside each main group. -/
+def stD : List Tr := eval% (("<<inner>>".splitOn ";").map fun l => mkT 8 (rdW l))
+/-- The number of main groups in each class. -/
+def clD : List ℕ := [<<sizes>>]
+/-- The words alone, without the factors. -/
+def D0 : Dat := ⟨tpD, stD, clD, CT.lf 0, fun _ => CT.lf 0⟩
+def yP : List (ℕ × ℕ) := eval% (letList 16 pwL)
+theorem pw_eq : lvs tpD = pwL := eqL_ok (by decide +kernel)
+theorem yP_eq : letList 16 pwL = yP := by decide +kernel
+theorem pw_len : pwL.length = 2706 := by decide +kernel
+theorem st_len : stD.length = 2706 := by decide +kernel
+theorem cl_sum : clD.sum = 2706 := by decide +kernel
+theorem cl_len : clD.length = 145 := by decide +kernel
+theorem pw_T : lenW 16 pwL = true := by decide +kernel
+end OMA.RendezvousGrid

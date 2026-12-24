@@ -1,0 +1,160 @@
+import RA
+import W24
+
+set_option maxRecDepth 100000
+namespace OMA.RendezvousGrid
+def Y78 : CT := eval% (mkC 497 (rdT "<<class78>>") 0 20 0 497)
+def sU78 : String := "<<plus78>>"
+def U78 : CT := eval% (mkS 497 1 sU78)
+def cU78 : ℕ := eval% ((List.range 497).foldl (fun a k => a + cue 497 (U78.col k)) 0)
+def sV78 : String := "<<minus78>>"
+def V78 : CT := eval% (mkS 497 5000011 sV78)
+def cV78 : ℕ := eval% ((List.range 497).foldl (fun a k => a + cue 497 (V78.col k)) 0)
+def Z78 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words78>>") (mkL 497 sU78) (mkL 497 sV78))
+def yF78 : List (ℕ × ℕ) := eval% (letList 21 ((Z78.map Prod.fst).map (· ++ [false])))
+def yT78 : List (ℕ × ℕ) := eval% (letList 21 ((Z78.map Prod.fst).map (· ++ [true])))
+def cs78 : List ℕ := [<<count78>>]
+theorem o78 : D0.o 78 = 1438 := by decide +kernel
+theorem m78 : D0.m 78 = 79 := by decide +kernel
+theorem w78 : D0.ws 78 = Z78.map Prod.fst := ws_ok pw_eq o78 m78 (by decide +kernel) (by decide +kernel)
+theorem b78 : D0.cs 78 = cs78 := cs_ok o78 m78 (by decide +kernel) (by decide +kernel)
+theorem n78 : (Z78.map Prod.fst).length = 497 := by decide +kernel
+theorem f78 : letList 21 ((Z78.map Prod.fst).map (· ++ [false])) = yF78 := by decide +kernel
+theorem t78 : letList 21 ((Z78.map Prod.fst).map (· ++ [true])) = yT78 := by decide +kernel
+theorem y78 : Y78.ok = true := by decide +kernel
+theorem u78 : Cols 497 U78 cU78 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v78 : Cols 497 V78 cV78 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l78 : lenW 20 (Z78.map Prod.fst) = true := by decide +kernel
+def Y79 : CT := eval% (mkC 81 (rdT "<<class79>>") 0 20 0 81)
+def sU79 : String := "<<plus79>>"
+def U79 : CT := eval% (mkS 81 1 sU79)
+def cU79 : ℕ := eval% ((List.range 81).foldl (fun a k => a + cue 81 (U79.col k)) 0)
+def sV79 : String := "<<minus79>>"
+def V79 : CT := eval% (mkS 81 5000011 sV79)
+def cV79 : ℕ := eval% ((List.range 81).foldl (fun a k => a + cue 81 (V79.col k)) 0)
+def Z79 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words79>>") (mkL 81 sU79) (mkL 81 sV79))
+def yF79 : List (ℕ × ℕ) := eval% (letList 21 ((Z79.map Prod.fst).map (· ++ [false])))
+def yT79 : List (ℕ × ℕ) := eval% (letList 21 ((Z79.map Prod.fst).map (· ++ [true])))
+def cs79 : List ℕ := [<<count79>>]
+theorem o79 : D0.o 79 = 1517 := by decide +kernel
+theorem m79 : D0.m 79 = 19 := by decide +kernel
+theorem w79 : D0.ws 79 = Z79.map Prod.fst := ws_ok pw_eq o79 m79 (by decide +kernel) (by decide +kernel)
+theorem b79 : D0.cs 79 = cs79 := cs_ok o79 m79 (by decide +kernel) (by decide +kernel)
+theorem n79 : (Z79.map Prod.fst).length = 81 := by decide +kernel
+theorem f79 : letList 21 ((Z79.map Prod.fst).map (· ++ [false])) = yF79 := by decide +kernel
+theorem t79 : letList 21 ((Z79.map Prod.fst).map (· ++ [true])) = yT79 := by decide +kernel
+theorem y79 : Y79.ok = true := by decide +kernel
+theorem u79 : Cols 81 U79 cU79 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v79 : Cols 81 V79 cV79 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l79 : lenW 20 (Z79.map Prod.fst) = true := by decide +kernel
+def Y80 : CT := CT.lf 8388608
+def sU80 : String := "<<plus80>>"
+def U80 : CT := eval% (mkS 1 1 sU80)
+def cU80 : ℕ := eval% ((List.range 1).foldl (fun a k => a + cue 1 (U80.col k)) 0)
+def sV80 : String := "<<minus80>>"
+def V80 : CT := eval% (mkS 1 5000011 sV80)
+def cV80 : ℕ := eval% ((List.range 1).foldl (fun a k => a + cue 1 (V80.col k)) 0)
+def Z80 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words80>>") (mkL 1 sU80) (mkL 1 sV80))
+def yF80 : List (ℕ × ℕ) := eval% (letList 21 ((Z80.map Prod.fst).map (· ++ [false])))
+def yT80 : List (ℕ × ℕ) := eval% (letList 21 ((Z80.map Prod.fst).map (· ++ [true])))
+def cs80 : List ℕ := [<<count80>>]
+theorem o80 : D0.o 80 = 1536 := by decide +kernel
+theorem m80 : D0.m 80 = 1 := by decide +kernel
+theorem w80 : D0.ws 80 = Z80.map Prod.fst := ws_ok pw_eq o80 m80 (by decide +kernel) (by decide +kernel)
+theorem b80 : D0.cs 80 = cs80 := cs_ok o80 m80 (by decide +kernel) (by decide +kernel)
+theorem n80 : (Z80.map Prod.fst).length = 1 := by decide +kernel
+theorem f80 : letList 21 ((Z80.map Prod.fst).map (· ++ [false])) = yF80 := by decide +kernel
+theorem t80 : letList 21 ((Z80.map Prod.fst).map (· ++ [true])) = yT80 := by decide +kernel
+theorem y80 : Y80.ok = true := by decide +kernel
+theorem u80 : Cols 1 U80 cU80 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v80 : Cols 1 V80 cV80 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l80 : lenW 20 (Z80.map Prod.fst) = true := by decide +kernel
+def Y81 : CT := CT.lf 8388608
+def sU81 : String := "<<plus81>>"
+def U81 : CT := eval% (mkS 1 1 sU81)
+def cU81 : ℕ := eval% ((List.range 1).foldl (fun a k => a + cue 1 (U81.col k)) 0)
+def sV81 : String := "<<minus81>>"
+def V81 : CT := eval% (mkS 1 5000011 sV81)
+def cV81 : ℕ := eval% ((List.range 1).foldl (fun a k => a + cue 1 (V81.col k)) 0)
+def Z81 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words81>>") (mkL 1 sU81) (mkL 1 sV81))
+def yF81 : List (ℕ × ℕ) := eval% (letList 21 ((Z81.map Prod.fst).map (· ++ [false])))
+def yT81 : List (ℕ × ℕ) := eval% (letList 21 ((Z81.map Prod.fst).map (· ++ [true])))
+def cs81 : List ℕ := [<<count81>>]
+theorem o81 : D0.o 81 = 1537 := by decide +kernel
+theorem m81 : D0.m 81 = 1 := by decide +kernel
+theorem w81 : D0.ws 81 = Z81.map Prod.fst := ws_ok pw_eq o81 m81 (by decide +kernel) (by decide +kernel)
+theorem b81 : D0.cs 81 = cs81 := cs_ok o81 m81 (by decide +kernel) (by decide +kernel)
+theorem n81 : (Z81.map Prod.fst).length = 1 := by decide +kernel
+theorem f81 : letList 21 ((Z81.map Prod.fst).map (· ++ [false])) = yF81 := by decide +kernel
+theorem t81 : letList 21 ((Z81.map Prod.fst).map (· ++ [true])) = yT81 := by decide +kernel
+theorem y81 : Y81.ok = true := by decide +kernel
+theorem u81 : Cols 1 U81 cU81 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v81 : Cols 1 V81 cV81 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l81 : lenW 20 (Z81.map Prod.fst) = true := by decide +kernel
+def Y82 : CT := CT.lf 8388608
+def sU82 : String := "<<plus82>>"
+def U82 : CT := eval% (mkS 1 1 sU82)
+def cU82 : ℕ := eval% ((List.range 1).foldl (fun a k => a + cue 1 (U82.col k)) 0)
+def sV82 : String := "<<minus82>>"
+def V82 : CT := eval% (mkS 1 5000011 sV82)
+def cV82 : ℕ := eval% ((List.range 1).foldl (fun a k => a + cue 1 (V82.col k)) 0)
+def Z82 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words82>>") (mkL 1 sU82) (mkL 1 sV82))
+def yF82 : List (ℕ × ℕ) := eval% (letList 21 ((Z82.map Prod.fst).map (· ++ [false])))
+def yT82 : List (ℕ × ℕ) := eval% (letList 21 ((Z82.map Prod.fst).map (· ++ [true])))
+def cs82 : List ℕ := [<<count82>>]
+theorem o82 : D0.o 82 = 1538 := by decide +kernel
+theorem m82 : D0.m 82 = 1 := by decide +kernel
+theorem w82 : D0.ws 82 = Z82.map Prod.fst := ws_ok pw_eq o82 m82 (by decide +kernel) (by decide +kernel)
+theorem b82 : D0.cs 82 = cs82 := cs_ok o82 m82 (by decide +kernel) (by decide +kernel)
+theorem n82 : (Z82.map Prod.fst).length = 1 := by decide +kernel
+theorem f82 : letList 21 ((Z82.map Prod.fst).map (· ++ [false])) = yF82 := by decide +kernel
+theorem t82 : letList 21 ((Z82.map Prod.fst).map (· ++ [true])) = yT82 := by decide +kernel
+theorem y82 : Y82.ok = true := by decide +kernel
+theorem u82 : Cols 1 U82 cU82 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v82 : Cols 1 V82 cV82 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l82 : lenW 20 (Z82.map Prod.fst) = true := by decide +kernel
+def Y83 : CT := CT.lf 8388608
+def sU83 : String := "<<plus83>>"
+def U83 : CT := eval% (mkS 1 1 sU83)
+def cU83 : ℕ := eval% ((List.range 1).foldl (fun a k => a + cue 1 (U83.col k)) 0)
+def sV83 : String := "<<minus83>>"
+def V83 : CT := eval% (mkS 1 5000011 sV83)
+def cV83 : ℕ := eval% ((List.range 1).foldl (fun a k => a + cue 1 (V83.col k)) 0)
+def Z83 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words83>>") (mkL 1 sU83) (mkL 1 sV83))
+def yF83 : List (ℕ × ℕ) := eval% (letList 21 ((Z83.map Prod.fst).map (· ++ [false])))
+def yT83 : List (ℕ × ℕ) := eval% (letList 21 ((Z83.map Prod.fst).map (· ++ [true])))
+def cs83 : List ℕ := [<<count83>>]
+theorem o83 : D0.o 83 = 1539 := by decide +kernel
+theorem m83 : D0.m 83 = 1 := by decide +kernel
+theorem w83 : D0.ws 83 = Z83.map Prod.fst := ws_ok pw_eq o83 m83 (by decide +kernel) (by decide +kernel)
+theorem b83 : D0.cs 83 = cs83 := cs_ok o83 m83 (by decide +kernel) (by decide +kernel)
+theorem n83 : (Z83.map Prod.fst).length = 1 := by decide +kernel
+theorem f83 : letList 21 ((Z83.map Prod.fst).map (· ++ [false])) = yF83 := by decide +kernel
+theorem t83 : letList 21 ((Z83.map Prod.fst).map (· ++ [true])) = yT83 := by decide +kernel
+theorem y83 : Y83.ok = true := by decide +kernel
+theorem u83 : Cols 1 U83 cU83 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v83 : Cols 1 V83 cV83 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l83 : lenW 20 (Z83.map Prod.fst) = true := by decide +kernel
+def Y84 : CT := eval% (mkC 194 (rdT "<<class84>>") 0 20 0 194)
+def sU84 : String := "<<plus84>>"
+def U84 : CT := eval% (mkS 194 1 sU84)
+def cU84 : ℕ := eval% ((List.range 194).foldl (fun a k => a + cue 194 (U84.col k)) 0)
+def sV84 : String := "<<minus84>>"
+def V84 : CT := eval% (mkS 194 5000011 sV84)
+def cV84 : ℕ := eval% ((List.range 194).foldl (fun a k => a + cue 194 (V84.col k)) 0)
+def Z84 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words84>>") (mkL 194 sU84) (mkL 194 sV84))
+def yF84 : List (ℕ × ℕ) := eval% (letList 21 ((Z84.map Prod.fst).map (· ++ [false])))
+def yT84 : List (ℕ × ℕ) := eval% (letList 21 ((Z84.map Prod.fst).map (· ++ [true])))
+def cs84 : List ℕ := [<<count84>>]
+theorem o84 : D0.o 84 = 1540 := by decide +kernel
+theorem m84 : D0.m 84 = 32 := by decide +kernel
+theorem w84 : D0.ws 84 = Z84.map Prod.fst := ws_ok pw_eq o84 m84 (by decide +kernel) (by decide +kernel)
+theorem b84 : D0.cs 84 = cs84 := cs_ok o84 m84 (by decide +kernel) (by decide +kernel)
+theorem n84 : (Z84.map Prod.fst).length = 194 := by decide +kernel
+theorem f84 : letList 21 ((Z84.map Prod.fst).map (· ++ [false])) = yF84 := by decide +kernel
+theorem t84 : letList 21 ((Z84.map Prod.fst).map (· ++ [true])) = yT84 := by decide +kernel
+theorem y84 : Y84.ok = true := by decide +kernel
+theorem u84 : Cols 194 U84 cU84 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v84 : Cols 194 V84 cV84 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l84 : lenW 20 (Z84.map Prod.fst) = true := by decide +kernel
+end OMA.RendezvousGrid

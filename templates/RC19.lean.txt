@@ -1,0 +1,28 @@
+import RA
+import W24
+
+set_option maxRecDepth 100000
+namespace OMA.RendezvousGrid
+def Y101 : CT := eval% (mkC 483 (rdT "<<class101>>") 0 20 0 483)
+def sU101 : String := "<<plus101>>"
+def U101 : CT := eval% (mkS 483 1 sU101)
+def cU101 : ℕ := eval% ((List.range 483).foldl (fun a k => a + cue 483 (U101.col k)) 0)
+def sV101 : String := "<<minus101>>"
+def V101 : CT := eval% (mkS 483 5000011 sV101)
+def cV101 : ℕ := eval% ((List.range 483).foldl (fun a k => a + cue 483 (V101.col k)) 0)
+def Z101 : List (List Bool × List ℕ × List ℕ) := eval% (mkZ (rdW "<<words101>>") (mkL 483 sU101) (mkL 483 sV101))
+def yF101 : List (ℕ × ℕ) := eval% (letList 21 ((Z101.map Prod.fst).map (· ++ [false])))
+def yT101 : List (ℕ × ℕ) := eval% (letList 21 ((Z101.map Prod.fst).map (· ++ [true])))
+def cs101 : List ℕ := [<<count101>>]
+theorem o101 : D0.o 101 = 1972 := by decide +kernel
+theorem m101 : D0.m 101 = 82 := by decide +kernel
+theorem w101 : D0.ws 101 = Z101.map Prod.fst := ws_ok pw_eq o101 m101 (by decide +kernel) (by decide +kernel)
+theorem b101 : D0.cs 101 = cs101 := cs_ok o101 m101 (by decide +kernel) (by decide +kernel)
+theorem n101 : (Z101.map Prod.fst).length = 483 := by decide +kernel
+theorem f101 : letList 21 ((Z101.map Prod.fst).map (· ++ [false])) = yF101 := by decide +kernel
+theorem t101 : letList 21 ((Z101.map Prod.fst).map (· ++ [true])) = yT101 := by decide +kernel
+theorem y101 : Y101.ok = true := by decide +kernel
+theorem u101 : Cols 483 U101 cU101 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem v101 : Cols 483 V101 cV101 := by unfold Cols; exact Nat.eq_of_beq_eq_true (by decide +kernel)
+theorem l101 : lenW 20 (Z101.map Prod.fst) = true := by decide +kernel
+end OMA.RendezvousGrid
